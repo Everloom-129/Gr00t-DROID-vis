@@ -1,0 +1,36 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+
+# Node (if tooling is added later)
+node_modules/
+dist/
+.cache/
+
+# Python (if analysis scripts are added)
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Large raw data (keep only processed MP4s)
+*.bag
+*.hdf5
+*.h5
+*.pkl
+*.npy
+*.npz
